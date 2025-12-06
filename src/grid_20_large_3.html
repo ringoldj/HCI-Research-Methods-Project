@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="/css/styles.css">
+    </head>
+
+    <script>
+        const startTime = Date.now();
+        const selectionApp = Math.floor(Math.random() * 10);
+        let trialTime = Date.now()
+        let clicks = 0;
+        function appClicked(appNum) {
+            clicks ++
+            if (appNum == selectionApp){
+                trialTime = Date.now() - startTime
+                localStorage.setItem("grid_20_large_3", JSON.stringify({ trialTime, clicks }));
+                window.location.href = "grid_20_large_4.html"
+            }
+        }
+        function shuffle(array) {
+            let currentIndex = array.length;
+            while (currentIndex != 0) {
+                let randomIndex = Math.floor(Math.random() * currentIndex);
+                currentIndex--;
+
+                [array[currentIndex], array[randomIndex]] = [
+                  array[randomIndex], array[currentIndex]];
+            }
+        }
+    </script>
+
+    <body>
+        <div class="header">
+            <h1 id="trialInstructions"></h1>
+        </div>
+        <div class="grid-container">
+
+            <div class="row">
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app0"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(0)">
+                            <img id="appImg0" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app1"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(1)">
+                            <img id="appImg1" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app2"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(2)">
+                            <img id="appImg2" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app3"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(3)">
+                            <img id="appImg3" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app4"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(4)">
+                            <img id="appImg4" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app5"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(5)">
+                            <img id="appImg5" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app6"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(6)">
+                            <img id="appImg6" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app7"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(7)">
+                            <img id="appImg7" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app8"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(8)">
+                            <img id="appImg8" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app9"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(9)">
+                            <img id="appImg9" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app10"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(10)">
+                            <img id="appImg10" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app11"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(11)">
+                            <img id="appImg11" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app12"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(12)">
+                            <img id="appImg12" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app13"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(13)">
+                            <img id="appImg13" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app14"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(14)">
+                            <img id="appImg14" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app15"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(15)">
+                            <img id="appImg15" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app16"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(16)">
+                            <img id="appImg16" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app17"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(17)">
+                            <img id="appImg17" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app18"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(18)">
+                            <img id="appImg18" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="large gridview app">
+                    <div class="app name">
+                        <h2 id="app19"></h2>
+                    </div>
+                    <div class="grid-app">
+                        <button onclick="appClicked(19)">
+                            <img id="appImg19" class="large-grid-img">
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </body>
+
+    <script>
+        animals = [
+            {name: "Dog", img: "/img/Dog.jpg"},
+            {name: "Cat", img: "/img/Cat.jpeg"},
+            {name: "Cow", img: "/img/Cow.jpg"},
+            {name: "Lion", img: "/img/Lion.jpg"},
+            {name: "Elephant", img: "/img/Elephant.jpg"},
+            {name: "Giraffe", img: "/img/Giraffe.jpeg"},
+            {name: "Bird", img: "/img/Bird.jpg"},
+            {name: "Shark", img: "/img/Shark.jpg"},
+            {name: "Dolphin", img: "/img/Dolphin.jpg"},
+            {name: "Monkey", img: "/img/Monkey.jpg"},
+            {name: "Mouse", img: "/img/Mouse.jpeg"},
+            {name: "Pig", img: "/img/Pig.jpeg"},
+            {name: "Chicken", img: "/img/Chicken.jpeg"},
+            {name: "Camel", img: "/img/Camel.jpeg"},
+            {name: "Panda", img: "/img/Panda.jpeg"},
+            {name: "Lizard", img: "/img/Lizard.jpeg"},
+            {name: "Horse", img: "/img/Horse.jpeg"},
+            {name: "Fish", img: "/img/Fish.jpeg"},
+            {name: "Frog", img: "/img/Frog.jpeg"},
+            {name: "Turtle", img: "/img/Turtle.jpeg"}
+        ];
+        animalOrder = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19];
+        shuffle(animalOrder);
+        
+
+        document.getElementById("trialInstructions").textContent = "Please select the " + animals[animalOrder[selectionApp]].name;
+        document.getElementById("app0").textContent = animals[animalOrder[0]].name;
+        document.getElementById("appImg0").src = animals[animalOrder[0]].img;
+        document.getElementById("app1").textContent = animals[animalOrder[1]].name;
+        document.getElementById("appImg1").src = animals[animalOrder[1]].img;
+        document.getElementById("app2").textContent = animals[animalOrder[2]].name;
+        document.getElementById("appImg2").src = animals[animalOrder[2]].img;
+        document.getElementById("app3").textContent = animals[animalOrder[3]].name;
+        document.getElementById("appImg3").src = animals[animalOrder[3]].img;
+        document.getElementById("app4").textContent = animals[animalOrder[4]].name;
+        document.getElementById("appImg4").src = animals[animalOrder[4]].img;
+        document.getElementById("app5").textContent = animals[animalOrder[5]].name;
+        document.getElementById("appImg5").src = animals[animalOrder[5]].img;
+        document.getElementById("app6").textContent = animals[animalOrder[6]].name;
+        document.getElementById("appImg6").src = animals[animalOrder[6]].img;
+        document.getElementById("app7").textContent = animals[animalOrder[7]].name;
+        document.getElementById("appImg7").src = animals[animalOrder[7]].img;
+        document.getElementById("app8").textContent = animals[animalOrder[8]].name;
+        document.getElementById("appImg8").src = animals[animalOrder[8]].img;
+        document.getElementById("app9").textContent = animals[animalOrder[9]].name;
+        document.getElementById("appImg9").src = animals[animalOrder[9]].img;
+        document.getElementById("app10").textContent = animals[animalOrder[10]].name;
+        document.getElementById("appImg10").src = animals[animalOrder[10]].img;
+        document.getElementById("app11").textContent = animals[animalOrder[11]].name;
+        document.getElementById("appImg11").src = animals[animalOrder[11]].img;
+        document.getElementById("app12").textContent = animals[animalOrder[12]].name;
+        document.getElementById("appImg12").src = animals[animalOrder[12]].img;
+        document.getElementById("app13").textContent = animals[animalOrder[13]].name;
+        document.getElementById("appImg13").src = animals[animalOrder[13]].img;
+        document.getElementById("app14").textContent = animals[animalOrder[14]].name;
+        document.getElementById("appImg14").src = animals[animalOrder[14]].img;
+        document.getElementById("app15").textContent = animals[animalOrder[15]].name;
+        document.getElementById("appImg15").src = animals[animalOrder[15]].img;
+        document.getElementById("app16").textContent = animals[animalOrder[16]].name;
+        document.getElementById("appImg16").src = animals[animalOrder[16]].img;
+        document.getElementById("app17").textContent = animals[animalOrder[17]].name;
+        document.getElementById("appImg17").src = animals[animalOrder[17]].img;
+        document.getElementById("app18").textContent = animals[animalOrder[18]].name;
+        document.getElementById("appImg18").src = animals[animalOrder[18]].img;
+        document.getElementById("app19").textContent = animals[animalOrder[19]].name;
+        document.getElementById("appImg19").src = animals[animalOrder[19]].img;
+    </script>
+</html>
